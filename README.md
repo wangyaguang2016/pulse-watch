@@ -5,12 +5,14 @@ Static smartwatch storefront demo, Apple-style minimal layout, plain HTML/CSS/JS
 ## Contents
 
 - `index.html` — single-file site: home, Adults/Kids split, product grid and product detail with image gallery.
+- `assets/w12mini/` — W12mini+ adult smartwatch images (main image + 19 feature/detail shots).
 - `assets/lt38/` — LT38 detail images (main image + 8 feature/detail shots).
 - `assets/lt21/` — LT21 detail images (main image + 11 feature/detail shots).
 - `assets/lt56/` — LT56 detail images (main image + 15 feature/detail shots).
 
 ## Current products
 
+- **W12mini+ Sports & Health Smartwatch** (Adults): 1.85" IPS 320×380 2.5D touch, BT 5.4 calling, 24h heart rate / HRV / SpO2 / sleep / BP/ECG/temp / female health, GPS multi-sport tracking, WhatsApp/Telegram/SMS notifications, NFC, IP68 swim-proof, 220mAh wireless charge, ChatGPT voice assistant, 500+ faces, matte black / silver / rose gold.
 - **LT38 Video Call Smartwatch** (Kids): 1.85" 240×280, 4G SIM, WIFI/LBS location, HD camera video call, voice chat, SOS, GEO fence, 12.7mm body, IP65, Setracker / Carepro+ app.
 - **LT21 4G Kids Smartwatch** (Kids): 240×240, 4G/3G/2G, GPS/LBS/WiFi location, HD front camera video call, voice message, SOS, GEO fence, class mode, alarm, steps, flashlight, 650mAh, IP67, CarePro+ / SeTracker app.
 - **LT56 4G Kids Smartwatch** (Kids): 1.83" IPS 240×286, 4G/3G/2G, GPS/AGPS/LBS/WiFi location, 0.3MP wide-angle camera video call, SOS, GEO fence, non-disturb mode, 700mAh magnetic charge, IP67, Android / iOS app.
