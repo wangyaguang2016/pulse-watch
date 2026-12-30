@@ -54,7 +54,8 @@
   .split-card{background:var(--soft);border-radius:var(--radius);padding:44px 32px;text-align:center;overflow:hidden}
   .split-card h2{font-size:28px;font-weight:700}
   .split-card p{color:var(--sub);margin:10px 0 20px}
-  .split-art{margin:24px auto 0;max-width:240px}
+  .split-art{margin:24px auto 0;max-width:200px}
+  .split-art img{border-radius:18px}
 
   /* ===== Filter tabs ===== */
   .tabs{display:flex;gap:10px;justify-content:center;margin-bottom:34px;flex-wrap:wrap}
@@ -63,19 +64,20 @@
 
   /* ===== Product grid ===== */
   .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
-  .card{background:var(--soft);border-radius:var(--radius);padding:28px 24px;text-align:center;transition:.2s}
+  .card{background:var(--soft);border-radius:var(--radius);padding:24px;text-align:center;transition:.2s}
   .card:hover{transform:translateY(-4px)}
-  .card-art{margin:0 auto 20px;max-width:170px}
+  .card-art{margin:0 auto 18px;aspect-ratio:1/1;border-radius:16px;overflow:hidden;background:#e9ebef}
+  .card-art img{width:100%;height:100%;object-fit:cover}
   .card .tag{display:inline-block;font-size:12px;font-weight:600;color:var(--blue);text-transform:uppercase;letter-spacing:.06em;margin-bottom:6px}
   .card h3{font-size:19px;font-weight:600}
   .card .tagline{color:var(--sub);font-size:14px;margin:6px 0 12px;min-height:38px}
   .card .price{color:var(--sub);font-size:14px;margin-bottom:14px}
-  .card .link-blue{font-size:14px}
+  .empty{grid-column:1/-1;text-align:center;color:var(--sub);padding:40px 0;font-size:16px}
 
   /* ===== Detail ===== */
   .detail-hero{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:center;padding:40px 0}
-  .detail-art{background:var(--soft);border-radius:var(--radius);aspect-ratio:1/1;display:grid;place-items:center}
-  .detail-art svg{width:60%}
+  .detail-art{background:var(--soft);border-radius:var(--radius);aspect-ratio:1/1;display:grid;place-items:center;overflow:hidden}
+  .detail-art img{width:100%;height:100%;object-fit:cover}
   .detail-info .tag{color:var(--blue);font-size:14px;font-weight:600;text-transform:uppercase;letter-spacing:.06em}
   .detail-info h1{font-size:38px;font-weight:700;letter-spacing:-.01em;margin:10px 0}
   .detail-info .tagline{color:var(--sub);font-size:18px;margin-bottom:18px}
@@ -88,6 +90,14 @@
   .colors{display:flex;gap:10px;margin:18px 0}
   .swatch{width:26px;height:26px;border-radius:50%;border:1px solid var(--line)}
   .detail-actions{display:flex;gap:16px;margin-top:26px;flex-wrap:wrap}
+
+  /* ===== Detail gallery ===== */
+  .gallery-head{margin:20px 0 22px}
+  .gallery-head h2{font-size:26px;font-weight:700}
+  .gallery{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+  .gallery figure{background:var(--soft);border-radius:18px;overflow:hidden}
+  .gallery img{width:100%;aspect-ratio:1/1;object-fit:cover}
+  .gallery figcaption{padding:12px 16px;font-size:14px;color:var(--sub)}
 
   /* ===== Footer ===== */
   footer{background:var(--soft);margin-top:60px;padding:40px 0 28px}
@@ -102,6 +112,7 @@
   @media (max-width:900px){
     .grid{grid-template-columns:repeat(2,1fr)}
     .detail-hero{grid-template-columns:1fr;gap:24px}
+    .gallery{grid-template-columns:repeat(2,1fr)}
     .foot-cols{grid-template-columns:repeat(2,1fr)}
     .hero h1{font-size:40px}
   }
@@ -111,6 +122,7 @@
     .burger{display:block}
     .split{grid-template-columns:1fr}
     .grid{grid-template-columns:1fr}
+    .gallery{grid-template-columns:1fr}
     .hero{padding:56px 22px 40px}
     .hero h1{font-size:32px}
     .foot-cols{grid-template-columns:1fr}
@@ -144,7 +156,7 @@
     <div class="foot-cols">
       <div class="foot-brand">
         <a class="brand" href="#/" style="color:var(--ink)">Pulse<span>Watch</span></a>
-        <p>Smartwatches for adults and kids — fitness, calling, GPS and family safety. Demo storefront; product details to be finalized.</p>
+        <p>Smartwatches for adults and kids — fitness, calling, GPS and family safety. Demo storefront; more models to be added.</p>
       </div>
       <div>
         <h4>Shop</h4>
@@ -180,64 +192,37 @@
 </footer>
 
 <script>
-  // ===== Product catalog (placeholders; images, prices and specs added from supplier materials) =====
+  // ===== Product catalog =====
   const products = [
-    // Adults
-    {id:"adult-pro-47", cat:"adults", tag:"Adults", name:"PulseWatch Pro 47", tagline:"Large display, fitness and health tracking for everyday training.", price:"Contact for price",
-     desc:"A full-featured adult smartwatch with a large display, workout modes and daily health insights. Final specifications are confirmed against the supplier datasheet.",
-     specs:{Display:"To be specified", "Battery Life":"To be specified", "Water Resistance":"To be specified", Compatibility:"To be specified", Sensors:"To be specified", Features:"To be specified"},
-     colors:["#1d1d1f","#8e8e93","#c9b8a3"]},
-    {id:"adult-classic-42", cat:"adults", tag:"Adults", name:"PulseWatch Classic 42", tagline:"Slim, understated design for work and daily wear.", price:"Contact for price",
-     desc:"A slim classic-style adult watch with a neutral look that pairs with business and casual outfits.",
-     specs:{Display:"To be specified", "Battery Life":"To be specified", "Water Resistance":"To be specified", Compatibility:"To be specified", Sensors:"To be specified", Features:"To be specified"},
-     colors:["#1d1d1f","#f2f2f7"]},
-    {id:"adult-ultra-49", cat:"adults", tag:"Adults", name:"PulseWatch Ultra 49", tagline:"Outdoor-ready build for sports and adventure.", price:"Contact for price",
-     desc:"An outdoor-focused flagship-style watch built for active use, sports and longer adventures.",
-     specs:{Display:"To be specified", "Battery Life":"To be specified", "Water Resistance":"To be specified", Compatibility:"To be specified", Sensors:"To be specified", Features:"To be specified"},
-     colors:["#3a3a3c","#d9a441"]},
-    {id:"adult-lite-40", cat:"adults", tag:"Adults", name:"PulseWatch Lite 40", tagline:"Lightweight daily watch with essential smart features.", price:"Contact for price",
-     desc:"A lightweight everyday smartwatch covering notifications, steps and basic health tracking.",
-     specs:{Display:"To be specified", "Battery Life":"To be specified", "Water Resistance":"To be specified", Compatibility:"To be specified", Sensors:"To be specified", Features:"To be specified"},
-     colors:["#e5e5ea","#5ac8fa"]},
-    {id:"adult-sport", cat:"adults", tag:"Adults", name:"PulseWatch Sport", tagline:"Training-focused modes and a sport band.", price:"Contact for price",
-     desc:"A sport-oriented watch with workout modes and a lightweight band for training sessions.",
-     specs:{Display:"To be specified", "Battery Life":"To be specified", "Water Resistance":"To be specified", Compatibility:"To be specified", Sensors:"To be specified", Features:"To be specified"},
-     colors:["#ff3b30","#34c759","#1d1d1f"]},
-    // Kids
-    {id:"kids-gps", cat:"kids", tag:"Kids", name:"PulseWatch Kids GPS", tagline:"GPS location, calls and family safety for children.", price:"Contact for price",
-     desc:"A kids' smartwatch focused on location, two-way calling and parent peace of mind.",
-     specs:{Display:"To be specified", "Battery Life":"To be specified", "Water Resistance":"To be specified", Compatibility:"To be specified", Sensors:"To be specified", Features:"GPS, calls, safety"},
-     colors:["#ffd60a","#5ac8fa"]},
-    {id:"kids-cartoon", cat:"kids", tag:"Kids", name:"PulseWatch Kids Cartoon", tagline:"Friendly colors and simple controls for younger kids.", price:"Contact for price",
-     desc:"A colorful kids' watch with an approachable interface and easy-to-use controls.",
-     specs:{Display:"To be specified", "Battery Life":"To be specified", "Water Resistance":"To be specified", Compatibility:"To be specified", Sensors:"To be specified", Features:"To be specified"},
-     colors:["#ff9f0a","#ff375f"]},
-    {id:"kids-call", cat:"kids", tag:"Kids", name:"PulseWatch Kids Call", tagline:"Two-way calling and chat for staying in touch.", price:"Contact for price",
-     desc:"A calling-focused kids' watch so children can reach parents from the wrist.",
-     specs:{Display:"To be specified", "Battery Life":"To be specified", "Water Resistance":"To be specified", Compatibility:"To be specified", Sensors:"To be specified", Features:"Calls, chat"},
-     colors:["#34c759","#1d1d1f"]},
-    {id:"kids-waterproof", cat:"kids", tag:"Kids", name:"PulseWatch Waterproof", tagline:"Kid-proof build for play and daily water splashes.", price:"Contact for price",
-     desc:"A durable kids' watch designed to handle daily splashes and active play.",
-     specs:{Display:"To be specified", "Battery Life":"To be specified", "Water Resistance":"To be specified", Compatibility:"To be specified", Sensors:"To be specified", Features:"To be specified"},
-     colors:["#5ac8fa","#ffd60a"]},
-    {id:"kids-growth", cat:"kids", tag:"Kids", name:"PulseWatch Kids Growth", tagline:"Activity, reminders and milestones for growing kids.", price:"Contact for price",
-     desc:"A kids' watch tracking daily activity, gentle reminders and growth milestones.",
-     specs:{Display:"To be specified", "Battery Life":"To be specified", "Water Resistance":"To be specified", Compatibility:"To be specified", Sensors:"To be specified", Features:"To be specified"},
-     colors:["#af52de","#ffd60a"]}
+    {
+      id:"lt38", cat:"kids", tag:"Kids", name:"LT38 Video Call Smartwatch",
+      tagline:"4G video call, WIFI/LBS location, SOS and family safety for kids.",
+      price:"Contact for price",
+      desc:"A kids' 4G smartwatch with a 1.85-inch 240×280 screen and a 12.7mm slim body. HD wide-angle camera for video calls, voice chat and dial calls, SOS emergency call, WIFI/LBS real-time location with history track, GEO fence, alarm clock and IP65 splash resistance. Paired with the parent app on the smartphone.",
+      specs:{
+        Display:"1.85 inch, 240×280",
+        Network:"4G SIM",
+        Location:"WIFI/LBS real-time location, history track",
+        Camera:"HD wide-angle camera, video call",
+        Safety:"SOS calling, GEO fence",
+        Body:"12.7mm slim body",
+        "Water Resistance":"IP65",
+        "Parent App":"Setracker / Carepro+"
+      },
+      colors:["#f2b8c6","#1d1d1f","#f2f2f7"],
+      images:[
+        {src:"assets/lt38/p01.jpg", caption:"Video call smartwatch"},
+        {src:"assets/lt38/p02.jpg", caption:"1.85-inch HD screen"},
+        {src:"assets/lt38/p03.jpg", caption:"4G video calling"},
+        {src:"assets/lt38/p04.jpg", caption:"Voice chat, dial & SOS"},
+        {src:"assets/lt38/p05.jpg", caption:"WIFI/LBS real-time location"},
+        {src:"assets/lt38/p06.jpg", caption:"12.7mm ultra-thin body"},
+        {src:"assets/lt38/p07.jpg", caption:"HD wide-angle camera"},
+        {src:"assets/lt38/p08.jpg", caption:"Large capacity battery"},
+        {src:"assets/lt38/p09.jpg", caption:"Parent control app"}
+      ]
+    }
   ];
-
-  // ===== Watch placeholder SVG =====
-  function watchSVG(color){
-    return '<svg viewBox="0 0 160 200" fill="none" xmlns="http://www.w3.org/2000/svg">' +
-      '<rect x="58" y="6" width="44" height="52" rx="12" fill="#c7c7cc"/>' +
-      '<rect x="58" y="142" width="44" height="52" rx="12" fill="#c7c7cc"/>' +
-      '<rect x="34" y="42" width="92" height="116" rx="26" fill="' + color + '"/>' +
-      '<circle cx="80" cy="100" r="34" fill="#1d1d1f"/>' +
-      '<circle cx="80" cy="100" r="26" fill="#0b0b0d"/>' +
-      '<path d="M80 88v12l9 6" stroke="#f5f5f7" stroke-width="3" stroke-linecap="round"/>' +
-      '<rect x="126" y="78" width="8" height="22" rx="4" fill="#8e8e93"/>' +
-    '</svg>';
-  }
 
   const app = document.getElementById('app');
   let currentFilter = 'all';
@@ -246,7 +231,7 @@
 
   function productCard(p){
     return '<article class="card">' +
-      '<div class="card-art">' + watchSVG(p.colors[0]) + '</div>' +
+      '<div class="card-art"><img src="' + p.images[0].src + '" alt="' + esc(p.name) + '" loading="lazy"></div>' +
       '<span class="tag">' + esc(p.tag) + '</span>' +
       '<h3>' + esc(p.name) + '</h3>' +
       '<p class="tagline">' + esc(p.tagline) + '</p>' +
@@ -259,28 +244,31 @@
     const list = filter==='all' ? products : products.filter(p=>p.cat===filter);
     const adultCount = products.filter(p=>p.cat==='adults').length;
     const kidsCount = products.filter(p=>p.cat==='kids').length;
+    const grid = list.length
+      ? list.map(productCard).join('')
+      : '<div class="empty">More models coming soon.</div>';
 
     return '' +
     '<header class="hero">' +
       '<div class="eyebrow">New · PulseWatch Series</div>' +
       '<h1>Watch.<br>On your wrist.</h1>' +
-      '<p>Smartwatches for adults and kids — fitness, calling, GPS and family safety, in one lineup.</p>' +
+      '<p>Smartwatches for adults and kids — calling, location, camera and family safety, in one lineup.</p>' +
       '<div class="cta-row">' +
         '<a class="btn btn-blue" href="#/category/all">Shop all</a>' +
-        '<a class="link-blue" href="#/category/adults">Explore adults</a>' +
+        '<a class="link-blue" href="#/category/kids">Explore kids</a>' +
       '</div>' +
     '</header>' +
 
     '<section>' +
       '<div class="wrap split">' +
         '<a class="split-card" href="#/category/adults">' +
-          '<h2>For Adults</h2><p>' + adultCount + ' models · fitness, classic and sport styles</p>' +
-          '<div class="split-art">' + watchSVG('#1d1d1f') + '</div>' +
+          '<h2>For Adults</h2><p>' + adultCount + (adultCount===1?' model':' models') + ' · fitness, classic and sport styles</p>' +
+          '<div class="split-art"></div>' +
           '<span class="link-blue">Shop adults</span>' +
         '</a>' +
         '<a class="split-card" href="#/category/kids">' +
-          '<h2>For Kids</h2><p>' + kidsCount + ' models · GPS, calls and family safety</p>' +
-          '<div class="split-art">' + watchSVG('#ffd60a') + '</div>' +
+          '<h2>For Kids</h2><p>' + kidsCount + (kidsCount===1?' model':' models') + ' · GPS, calls and family safety</p>' +
+          '<div class="split-art"></div>' +
           '<span class="link-blue">Shop kids</span>' +
         '</a>' +
       '</div>' +
@@ -295,7 +283,7 @@
           '<button class="tab' + (filter==='adults'?' active':'') + '" data-f="adults">Adults</button>' +
           '<button class="tab' + (filter==='kids'?' active':'') + '" data-f="kids">Kids</button>' +
         '</div>' +
-        '<div class="grid">' + list.map(productCard).join('') + '</div>' +
+        '<div class="grid">' + grid + '</div>' +
       '</div>' +
     '</section>';
   }
@@ -306,10 +294,14 @@
     const specs = Object.entries(p.specs).map(([k,v])=>
       '<tr><th>'+esc(k)+'</th><td>'+esc(v)+'</td></tr>').join('');
     const swatches = p.colors.map(c=>'<span class="swatch" style="background:'+c+'"></span>').join('');
+    // gallery excludes the hero image to avoid repeating the same photo
+    const gallery = p.images.slice(1).map(im=>
+      '<figure><img src="' + im.src + '" alt="' + esc(im.caption) + '"><figcaption>' + esc(im.caption) + '</figcaption></figure>'
+    ).join('');
 
     return '<section>' +
       '<div class="wrap detail-hero">' +
-        '<div class="detail-art">' + watchSVG(p.colors[0]) + '</div>' +
+        '<div class="detail-art"><img src="' + p.images[0].src + '" alt="' + esc(p.name) + '"></div>' +
         '<div class="detail-info">' +
           '<span class="tag">' + esc(p.tag) + '</span>' +
           '<h1>' + esc(p.name) + '</h1>' +
@@ -323,6 +315,12 @@
             '<a class="link-blue" href="#/">All watches</a>' +
           '</div>' +
         '</div>' +
+      '</div>' +
+    '</section>' +
+    '<section>' +
+      '<div class="wrap">' +
+        '<div class="gallery-head"><h2>Details</h2></div>' +
+        '<div class="gallery">' + gallery + '</div>' +
       '</div>' +
     '</section>';
   }

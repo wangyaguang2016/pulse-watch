@@ -4,13 +4,12 @@ Static smartwatch storefront demo, Apple-style minimal layout, plain HTML/CSS/JS
 
 ## Contents
 
-- `index.html` — single-file site: home (hero, Adults/Kids split, product grid), category filter, and product detail views.
+- `index.html` — single-file site: home, Adults/Kids split, product grid and product detail with image gallery.
+- `assets/lt38/` — LT38 detail images (main image + 8 feature/detail shots).
 
-## Structure
+## Current product
 
-- Adults: 5 placeholder models
-- Kids: 5 placeholder models
-- Product detail: image slot, tagline, price, description, color swatches, spec table
+- **LT38 Video Call Smartwatch** (Kids): 1.85" 240×280, 4G SIM, WIFI/LBS location, HD camera video call, voice chat, SOS, GEO fence, 12.7mm body, IP65, Setracker / Carepro+ app.
 
 ## Preview locally
 
@@ -26,5 +25,5 @@ GitHub Pages from the `main` branch, root directory.
 
 ## Notes
 
-- Watch images, prices and specifications are placeholders until supplier materials are provided.
-- No third-party brand names, logos or product photos are used.
+- Prices and any further specifications are added once supplier materials are confirmed.
+- No third-party brand logos or product photos are used beyond the supplied LT38 supplier images.
