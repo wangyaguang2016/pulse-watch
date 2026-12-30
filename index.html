@@ -216,9 +216,9 @@
         {src:"assets/lt38/p03.jpg", caption:"4G video calling"},
         {src:"assets/lt38/p04.jpg", caption:"Voice chat, dial & SOS"},
         {src:"assets/lt38/p05.jpg", caption:"WIFI/LBS real-time location"},
-        {src:"assets/lt38/p06.jpg", caption:"12.7mm ultra-thin body"},
         {src:"assets/lt38/p07.jpg", caption:"HD wide-angle camera"},
         {src:"assets/lt38/p08.jpg", caption:"Large capacity battery"},
+        {src:"assets/lt38/p06.jpg", caption:"12.7mm ultra-thin body"},
         {src:"assets/lt38/p09.jpg", caption:"Parent control app"}
       ]
     },
@@ -240,12 +240,12 @@
       colors:["#5ac8fa","#f2b8c6","#1d1d1f"],
       images:[
         {src:"assets/lt21/q01.jpg", caption:"4G kids smartwatch"},
-        {src:"assets/lt21/q02.jpg", caption:"Voice message"},
         {src:"assets/lt21/q03.jpg", caption:"4G video calling"},
+        {src:"assets/lt21/q02.jpg", caption:"Voice message"},
         {src:"assets/lt21/q04.jpg", caption:"GPS/WiFi/LBS real-time location"},
-        {src:"assets/lt21/q05.jpg", caption:"IP67 waterproof"},
         {src:"assets/lt21/q06.jpg", caption:"Front selfie camera"},
         {src:"assets/lt21/q07.jpg", caption:"650mAh cobalt battery"},
+        {src:"assets/lt21/q05.jpg", caption:"IP67 waterproof"},
         {src:"assets/lt21/q08.jpg", caption:"Class mode do not disturb"},
         {src:"assets/lt21/q09.jpg", caption:"Alarm clock"},
         {src:"assets/lt21/q10.jpg", caption:"Smart steps"},
@@ -277,12 +277,12 @@
         {src:"assets/lt56/r04.jpg", caption:"1.83-inch IPS touch screen"},
         {src:"assets/lt56/r05.jpg", caption:"4G video calling"},
         {src:"assets/lt56/r06.jpg", caption:"Voice chat, dial & SOS"},
-        {src:"assets/lt56/r07.jpg", caption:"GPS/WiFi/LBS real-time location"},
         {src:"assets/lt56/r08.jpg", caption:"4G network"},
-        {src:"assets/lt56/r09.jpg", caption:"Puzzle games"},
+        {src:"assets/lt56/r07.jpg", caption:"GPS/WiFi/LBS real-time location"},
         {src:"assets/lt56/r10.jpg", caption:"HD wide-angle camera"},
         {src:"assets/lt56/r11.jpg", caption:"700mAh battery, magnetic charge"},
         {src:"assets/lt56/r12.jpg", caption:"IP67 waterproof"},
+        {src:"assets/lt56/r09.jpg", caption:"Puzzle games"},
         {src:"assets/lt56/r13.jpg", caption:"More features"},
         {src:"assets/lt56/r14.jpg", caption:"Parent control app"},
         {src:"assets/lt56/r15.jpg", caption:"Packing list"},
@@ -308,7 +308,8 @@
   }
 
   function homeView(filter){
-    const list = filter==='all' ? products : products.filter(p=>p.cat===filter);
+    const base = filter==='all' ? products : products.filter(p=>p.cat===filter);
+    const list = base.slice().sort((a,b)=>Number(a.id.replace(/\D/g,''))-Number(b.id.replace(/\D/g,'')));
     const adultCount = products.filter(p=>p.cat==='adults').length;
     const kidsCount = products.filter(p=>p.cat==='kids').length;
     const grid = list.length
