@@ -1,4 +1,4 @@
-# PulseWatch
+# SkyPulse
 
 Static smartwatch storefront demo, Apple-style minimal layout, plain HTML/CSS/JS with hash routing. No backend, no build step.
 
