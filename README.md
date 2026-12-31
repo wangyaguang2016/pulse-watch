@@ -48,3 +48,4 @@ GitHub Pages from the `main` branch, root directory.
 
 - Prices and any further specifications are added once supplier materials are confirmed.
 - No third-party brand logos or product photos are used beyond the supplied LT38 supplier images.
+- Main images are normalized onto a 1000×1000 white canvas: product centered and scaled to a consistent size. Clicking any product image (card, detail hero or gallery) opens a lightbox zoom; close via the × button, backdrop click or Esc.
