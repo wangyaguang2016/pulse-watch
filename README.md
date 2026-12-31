@@ -12,6 +12,8 @@ Static smartwatch storefront demo, Apple-style minimal layout, plain HTML/CSS/JS
 - `assets/lt38/` — LT38 detail images (main image + 8 feature/detail shots).
 - `assets/lt21/` — LT21 detail images (main image + 11 feature/detail shots).
 - `assets/lt56/` — LT56 detail images (main image + 15 feature/detail shots).
+- `assets/y77/`, `assets/y76/`, `assets/y78/`, `assets/y08/`, `assets/y75/`, `assets/y06/` — Y-series 4G kids watch images (single catalog group shot each).
+- `assets/y05/` — Y05 4G kids watch images (main + 2 color variants).
 
 ## Current products
 
@@ -22,6 +24,13 @@ Static smartwatch storefront demo, Apple-style minimal layout, plain HTML/CSS/JS
 - **LT38 Video Call Smartwatch** (Kids): 1.85" 240×280, 4G SIM, WIFI/LBS location, HD camera video call, voice chat, SOS, GEO fence, 12.7mm body, IP65, Setracker / Carepro+ app.
 - **LT21 4G Kids Smartwatch** (Kids): 240×240, 4G/3G/2G, GPS/LBS/WiFi location, HD front camera video call, voice message, SOS, GEO fence, class mode, alarm, steps, flashlight, 650mAh, IP67, CarePro+ / SeTracker app.
 - **LT56 4G Kids Smartwatch** (Kids): 1.83" IPS 240×286, 4G/3G/2G, GPS/AGPS/LBS/WiFi location, 0.3MP wide-angle camera video call, SOS, GEO fence, non-disturb mode, 700mAh magnetic charge, IP67, Android / iOS app.
+- **Y77 4G Kids Smartwatch** (Kids): 1.83" color 240×284, 4G SIM, GPS/WiFi/LBS location, 0.3MP camera, 800mAh, ABS + silicone strap, SeTracker / SeTracker2 app, black / blue / pink.
+- **Y76 4G Kids Smartwatch** (Kids): 1.83" color 240×284, 4G SIM, GPS/WiFi/LBS location, 0.3MP camera, 801mAh, ABS + silicone strap, SeTracker / SeTracker2 app, black / blue / orange.
+- **Y78 4G Kids Smartwatch** (Kids): 1.83" color 240×284, 4G SIM, GPS/WiFi/LBS location, 0.3MP camera, 802mAh, ABS + silicone strap, SeTracker / SeTracker2 app, black / blue / pink.
+- **Y08 4G Kids Smartwatch** (Kids): 1.83" color 240×284, 4G SIM, GPS/WiFi/LBS location, 0.3MP camera, 803mAh, ABS + silicone strap, SeTracker / SeTracker2 app, black / blue / pink.
+- **Y75 4G Kids Smartwatch** (Kids): 1.83" color 240×284, 4G SIM, GPS/WiFi/LBS location, 0.3MP camera, 804mAh, ABS + silicone strap, SeTracker / SeTracker2 app, black / blue / pink.
+- **Y06 4G Kids Smartwatch** (Kids): 1.83" color 240×284, 4G SIM, GPS/WiFi/LBS location, 0.3MP camera, 804mAh, ABS + silicone strap, SeTracker / SeTracker2 app, black / blue / pink.
+- **Y05 4G Kids Smartwatch** (Kids): 1.83" color 240×284, 4G SIM, GPS/WiFi/LBS location, 0.3MP camera, 804mAh, ABS + silicone strap, SeTracker / SeTracker2 app, black / blue / pink.
 
 ## Preview locally
 
