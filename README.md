@@ -12,8 +12,8 @@ Static smartwatch storefront demo, Apple-style minimal layout, plain HTML/CSS/JS
 - `assets/lt38/` — LT38 detail images (main image + 8 feature/detail shots).
 - `assets/lt21/` — LT21 detail images (main image + 11 feature/detail shots).
 - `assets/lt56/` — LT56 detail images (main image + 15 feature/detail shots).
-- `assets/y77/`, `assets/y76/`, `assets/y78/`, `assets/y08/`, `assets/y75/`, `assets/y06/` — Y-series 4G kids watch images (single catalog group shot each).
-- `assets/y05/` — Y05 4G kids watch images (main + 2 color variants).
+- `assets/y77/`, `assets/y76/`, `assets/y78/`, `assets/y08/`, `assets/y75/`, `assets/y06/` — Y-series 4G kids watch white-background main images (background removed from catalog group shots).
+- `assets/y05/` — Y05 4G kids watch white-background images (main + 2 color variants).
 
 ## Current products
 
