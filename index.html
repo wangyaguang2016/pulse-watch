@@ -21,6 +21,14 @@
   .wrap{max-width:var(--maxw);margin:0 auto;padding:0 22px}
   .hidden{display:none!important}
 
+  /* ===== Top contact bar ===== */
+  .topbar{background:#000;color:#d2d2d7;font-size:12px}
+  .topbar-inner{display:flex;justify-content:center;align-items:center;gap:26px;flex-wrap:wrap;padding:8px 22px}
+  .topbar .item{display:inline-flex;align-items:center;gap:7px}
+  .topbar .item b{font-weight:600;color:#f5f5f7;letter-spacing:.02em}
+  .topbar a{color:#f5f5f7}
+  .topbar a:hover{text-decoration:underline}
+
   /* ===== Nav ===== */
   nav{background:#1d1d1f;color:#f5f5f7;position:sticky;top:0;z-index:50}
   .nav-inner{display:flex;align-items:center;justify-content:space-between;height:52px}
@@ -117,6 +125,7 @@
     .hero h1{font-size:40px}
   }
   @media (max-width:600px){
+    .topbar-inner{gap:12px;font-size:11px;padding:7px 16px}
     .nav-links{display:none;position:absolute;top:52px;left:0;right:0;background:#1d1d1f;flex-direction:column;padding:18px 22px;gap:16px}
     .nav-links.open{display:flex}
     .burger{display:block}
@@ -130,6 +139,14 @@
 </style>
 </head>
 <body>
+
+<div class="topbar">
+  <div class="wrap topbar-inner">
+    <span class="item"><b>WhatsApp</b><a href="https://wa.me/8615732660330" target="_blank" rel="noopener">+86 15732660330</a></span>
+    <span class="item"><b>WeChat</b><span>+86 15732660330</span></span>
+    <span class="item"><b>Email</b><a href="mailto:505316892@qq.com">505316892@qq.com</a></span>
+  </div>
+</div>
 
 <nav>
   <div class="wrap nav-inner">
