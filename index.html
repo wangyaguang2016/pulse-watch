@@ -5,6 +5,14 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>SkyPulse — Smart Watches for Adults &amp; Kids</title>
 <meta name="description" content="SkyPulse smartwatches for adults and kids. Fitness, calling, GPS and family safety features.">
+<!-- Google Analytics (GA4) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-98VQQ2CKFV"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-98VQQ2CKFV', {send_page_view: false});
+</script>
 <style>
   :root{
     --ink:#1d1d1f; --sub:#6e6e73; --bg:#fff; --soft:#f5f5f7; --line:#d2d2d7;
@@ -697,6 +705,12 @@
   const app = document.getElementById('app');
   let currentFilter = 'all';
 
+  function gaEvent(name, params){ if(typeof gtag === 'function') gtag('event', name, params || {}); }
+  function gaPage(){
+    if(typeof gtag !== 'function') return;
+    gtag('event', 'page_view', {page_path: location.hash || '#/', page_title: document.title});
+  }
+
   function esc(s){return String(s).replace(/[&<>"]/g, c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]))}
 
   function productCard(p){
@@ -804,7 +818,10 @@
     const hash = location.hash.replace(/^#\/?/, '') || 'category/all';
     let view;
     if(hash.startsWith('product/')){
-      view = detailView(hash.split('/')[1]);
+      const pid = hash.split('/')[1];
+      const p = products.find(x=>x.id===pid);
+      view = detailView(pid);
+      if(p) gaEvent('view_product', {product_id:p.id, product_name:p.name, product_category:p.tag});
     } else if(hash.startsWith('category/')){
       const f = hash.split('/')[1];
       currentFilter = ['adults','kids','all'].includes(f)?f:'all';
@@ -815,6 +832,7 @@
     app.innerHTML = view;
     window.scrollTo({top:0,behavior:'instant'});
     bindTabs();
+    gaPage();
   }
 
   function bindTabs(){
@@ -831,6 +849,13 @@
   document.querySelectorAll('#navLinks a').forEach(a=>a.addEventListener('click',()=>{
     document.getElementById('navLinks').classList.remove('open');
   }));
+
+  document.addEventListener('click', e=>{
+    const a = e.target.closest('a[href]');
+    if(!a) return;
+    if(a.href.includes('wa.me')) gaEvent('contact_click', {channel:'whatsapp'});
+    else if(a.href.startsWith('mailto:')) gaEvent('contact_click', {channel:'email'});
+  });
 
   document.getElementById('year').textContent = new Date().getFullYear();
   window.addEventListener('hashchange',router);
