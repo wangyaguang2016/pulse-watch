@@ -103,10 +103,10 @@
 
   /* ===== Product grid ===== */
   .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
-  .card{background:var(--soft);border-radius:var(--radius);padding:24px;text-align:center;transition:.2s}
+  .card{background:var(--soft);border-radius:var(--radius);padding:24px;text-align:center;transition:.2s;cursor:pointer}
   .card:hover{transform:translateY(-4px)}
   .card-art{margin:0 auto 18px;aspect-ratio:1/1;border-radius:16px;overflow:hidden;background:#fff;border:1px solid var(--line)}
-  .card-art img{width:100%;height:100%;object-fit:contain;padding:10px;cursor:zoom-in}
+  .card-art img{width:100%;height:100%;object-fit:contain;padding:10px;cursor:pointer}
   .card .tag{display:inline-block;font-size:12px;font-weight:600;color:var(--blue);text-transform:uppercase;letter-spacing:.06em;margin-bottom:6px}
   .card h3{font-size:19px;font-weight:600}
   .card .tagline{color:var(--sub);font-size:14px;margin:6px 0 12px;min-height:38px}
@@ -742,7 +742,7 @@
   function esc(s){return String(s).replace(/[&<>"]/g, c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]))}
 
   function productCard(p){
-    return '<article class="card">' +
+    return '<article class="card" data-id="' + p.id + '">' +
       '<div class="card-art"><img src="' + p.images[0].src + '" alt="' + esc(p.name) + '" loading="lazy"></div>' +
       '<span class="tag">' + esc(p.tag) + '</span>' +
       '<h3>' + esc(p.name) + '</h3>' +
@@ -873,6 +873,12 @@
     });
   }
 
+  document.addEventListener('click', e=>{
+    const card = e.target.closest('.card[data-id]');
+    if(!card) return;
+    location.hash = '#/product/' + card.dataset.id;
+  });
+
   document.getElementById('burger').addEventListener('click',()=>{
     document.getElementById('navLinks').classList.toggle('open');
   });
@@ -917,7 +923,7 @@
   app.addEventListener('click', e=>{
     const img = e.target.closest('img');
     if(!img) return;
-    if(!img.closest('.card-art,.detail-art,.gallery')) return;
+    if(!img.closest('.detail-art,.gallery')) return;
     openLb(img);
   });
   lb.addEventListener('click', e=>{ if(e.target.closest('[data-close]')) closeLb(); });
