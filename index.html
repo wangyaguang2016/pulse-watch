@@ -50,16 +50,17 @@
   .wrap{max-width:var(--maxw);margin:0 auto;padding:0 22px}
   .hidden{display:none!important}
 
-  /* ===== Top contact bar ===== */
-  .topbar{background:#000;color:#d2d2d7;font-size:12px}
-  .topbar-inner{display:flex;justify-content:center;align-items:center;gap:26px;flex-wrap:wrap;padding:8px 22px}
+  /* ===== Sticky top group (contact bar + nav) ===== */
+  .top-group{position:sticky;top:0;z-index:50;box-shadow:0 2px 10px rgba(0,0,0,.18)}
+  .topbar{background:#000;color:#e6e6e6;font-size:13px}
+  .topbar-inner{display:flex;justify-content:center;align-items:center;gap:26px;flex-wrap:wrap;padding:9px 22px}
   .topbar .item{display:inline-flex;align-items:center;gap:7px}
-  .topbar .item b{font-weight:600;color:#f5f5f7;letter-spacing:.02em}
-  .topbar a{color:#f5f5f7}
+  .topbar .item b{font-weight:700;color:#fff;letter-spacing:.02em}
+  .topbar a{color:#fff;font-weight:600}
   .topbar a:hover{text-decoration:underline}
 
   /* ===== Nav ===== */
-  nav{background:#1d1d1f;color:#f5f5f7;position:sticky;top:0;z-index:50}
+  nav{background:#1d1d1f;color:#f5f5f7}
   .nav-inner{display:flex;align-items:center;justify-content:space-between;height:52px}
   .brand{font-size:17px;font-weight:600;letter-spacing:.2px}
   .brand span{opacity:.6}
@@ -190,6 +191,7 @@
 </head>
 <body>
 
+<div class="top-group">
 <div class="topbar">
   <div class="wrap topbar-inner">
     <span class="item"><b>WhatsApp Business</b><a href="https://wa.me/8615732660330" target="_blank" rel="noopener">+86 15732660330</a></span>
@@ -216,6 +218,7 @@
     </div>
   </div>
 </nav>
+</div>
 
 <main id="app"></main>
 
