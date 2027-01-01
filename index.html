@@ -3,8 +3,8 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>SkyPulse — Smart Watches for Adults &amp; Kids</title>
-<meta name="description" content="SkyPulse smartwatches for adults and kids. Fitness, calling, GPS and family safety features.">
+<title>SkyPulse — Smartwatches &amp; AI Eyewear for Adults &amp; Kids</title>
+<meta name="description" content="SkyPulse smartwatches and AI eyewear for adults and kids. Fitness, calling, GPS, camera and family safety features.">
 <link rel="canonical" href="https://wangyaguang2016.github.io/skypulse/">
 <meta name="theme-color" content="#0071e3">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230071e3'/%3E%3Crect x='22' y='17' width='20' height='30' rx='6' fill='none' stroke='white' stroke-width='3'/%3E%3Ccircle cx='32' cy='32' r='3' fill='white'/%3E%3C/svg%3E">
@@ -89,7 +89,7 @@
   .section-sub{text-align:center;color:var(--sub);font-size:17px;margin-bottom:38px}
 
   /* ===== Category split ===== */
-  .split{display:grid;grid-template-columns:1fr 1fr;gap:22px}
+  .split{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
   .split-card{background:var(--soft);border-radius:var(--radius);padding:44px 32px;text-align:center;overflow:hidden}
   .split-card h2{font-size:28px;font-weight:700}
   .split-card p{color:var(--sub);margin:10px 0 20px}
@@ -169,6 +169,7 @@
   @media (max-width:900px){
     .grid{grid-template-columns:repeat(2,1fr)}
     .detail-hero{grid-template-columns:1fr;gap:24px}
+    .split{grid-template-columns:repeat(2,1fr)}
     .gallery{grid-template-columns:repeat(2,1fr)}
     .foot-cols{grid-template-columns:repeat(2,1fr)}
     .hero h1{font-size:40px}
@@ -203,7 +204,8 @@
     <div class="nav-links" id="navLinks">
       <a href="#/category/adults">Adults</a>
       <a href="#/category/kids">Kids</a>
-      <a href="#/category/all">All Watches</a>
+      <a href="#/category/eyewear">Eyewear</a>
+      <a href="#/category/all">All Products</a>
       <a href="#/footer">Support</a>
     </div>
     <div class="nav-cta">
@@ -222,14 +224,15 @@
     <div class="foot-cols">
       <div class="foot-brand">
         <a class="brand" href="#/" style="color:var(--ink)">Sky<span>Pulse</span></a>
-        <p>Smartwatches for adults and kids — fitness, calling, GPS and family safety. Demo storefront; more models to be added.</p>
+        <p>Smartwatches and AI eyewear for adults and kids — fitness, calling, GPS, camera and family safety. Demo storefront; more models to be added.</p>
       </div>
       <div>
         <h4>Shop</h4>
         <ul>
           <li><a href="#/category/adults">Adult Watches</a></li>
           <li><a href="#/category/kids">Kids Watches</a></li>
-          <li><a href="#/category/all">All Watches</a></li>
+          <li><a href="#/category/eyewear">AI Eyewear</a></li>
+          <li><a href="#/category/all">All Products</a></li>
         </ul>
       </div>
       <div>
@@ -723,6 +726,344 @@
         {src:"assets/w12classic/g14.jpg", caption:"Magnetic wireless charging, long battery life"},
         {src:"assets/w12classic/g15.jpg", caption:"Alipay offline QR payment"}
       ]
+    },
+    {
+      id:"wai4", cat:"eyewear", tag:"Eyewear", name:"WAI 4 AI Audio Glasses",
+      tagline:"38g open-ear audio glasses with single-mic noise cancellation and flashlight.",
+      price:"Contact for price",
+      desc:"Ultra-lightweight ergonomic frame with high-brightness flashlight and clear open-ear audio, hands-free illumination for outdoor activities, night walking and everyday tasks.",
+      specs:{
+        CPU:"L7106A6",
+        APP:"MActivePro",
+        Battery:"220mAh",
+        Bluetooth:"3.0 & 6.0",
+        Recording:"OPUS",
+        Weight:"38g",
+        Microphone:"Single-mic advanced noise cancellation",
+        "Voice Wake-Up":'Say "Hey Michael"'
+      },
+      colors:["#1d1d1f","#f2f2f7"],
+      images:[
+        {src:"assets/wai4/front.jpg", caption:"WAI 4 AI audio glasses"}
+      ]
+    },
+    {
+      id:"wai3", cat:"eyewear", tag:"Eyewear", name:"WAI 3 AI Camera Glasses",
+      tagline:"13MP camera glasses with voice interaction, wireless charging and IP67.",
+      price:"Contact for price",
+      desc:"AI-powered voice interaction, 13MP camera, high-fidelity audio and advanced multimodal AI. Lightweight, wireless charging, IP67 protection and built-in flashlight.",
+      specs:{
+        CPU:"JL7018F + Allwinner V821",
+        APP:"HeyCyan",
+        Storage:"Optional 16GB / 32GB",
+        WiFi:"Wi-Fi 4 2.4GHz",
+        Camera:"8MP sensor interpolated to 13MP, Sony IMX219 AAC lens",
+        Photo:"Original 3260×2464; APP interpolation 32MP (6590×4928)",
+        Video:"1200P@30fps; 1600×1200 landscape / 1440×1920 portrait",
+        Bluetooth:"3.0 & 5.4",
+        "Audio Recording":"WAV format",
+        "Wear Detection":"Support",
+        "Touch Control":"Right temple volume / music play-pause",
+        Microphones:"Dual-mic noise-reduction system",
+        "Voice Wake-Up":'Say "Hey Cyan", or single-press lower right button',
+        Weight:"44g"
+      },
+      colors:["#1d1d1f","#8b5cf6"],
+      images:[
+        {src:"assets/wai3/front.jpg", caption:"WAI 3 AI camera glasses"}
+      ]
+    },
+    {
+      id:"wai2", cat:"eyewear", tag:"Eyewear", name:"WAI 2 AI Audio Glasses",
+      tagline:"Modular open-ear audio glasses with interchangeable frames and touch control.",
+      price:"Contact for price",
+      desc:"Modular open-ear audio eyewear with three lightweight interchangeable frames, prescription lens support and touch control.",
+      specs:{
+        OS:"Wearmax OS",
+        Chipset:"JL7106A6",
+        Case:"PC + ABS",
+        Bluetooth:"6.0",
+        Battery:"90+90 mAh Li-Polymer",
+        Charging:"Magnetic Pogo Pin, 1-to-2 cable",
+        Controls:"Side touch buttons, volume & prev/next track",
+        Certifications:"CE, RoHS, UKCA",
+        "Wear Detection":"Supported",
+        "Interchangeable Frames":"Supported",
+        "Water Resistance":"IP54",
+        Compatibility:"Android / iOS"
+      },
+      colors:["#1d1d1f","#f2f2f7"],
+      images:[
+        {src:"assets/wai2/front.jpg", caption:"WAI 2 AI audio glasses"}
+      ]
+    },
+    {
+      id:"aiwatch5", cat:"adults", tag:"Adults", name:"AI Watch 5",
+      tagline:"1.32\" IPS round watch, BT 5.4 calling and AI voice assistant.",
+      price:"Contact for price",
+      desc:"A round fashion smartwatch with a 1.32-inch IPS 360×360 display, Bluetooth 5.4 calling, message notifications, AI voice assistant and WhatsApp & Telegram alerts.",
+      specs:{
+        Display:"1.32\" IPS, 360×360",
+        Platform:"JL7012F7, 192MHz",
+        Memory:"RAM 684KB / ROM 80MB",
+        Battery:"190mAh Li-Polymer",
+        Bluetooth:"5.4",
+        Features:"Message notification, BT call, AI voice assistant, WhatsApp & Telegram",
+        Color:"Black / Silver / Rose Gold"
+      },
+      colors:["#1d1d1f","#e5e5ea","#e8c9b8"],
+      images:[
+        {src:"assets/aiwatch5/front.jpg", caption:"AI Watch 5 round smartwatch"}
+      ]
+    },
+    {
+      id:"aiwatch4", cat:"adults", tag:"Adults", name:"AI Watch 4",
+      tagline:"1.32\" IPS round watch, BT 5.4 calling and AI voice assistant.",
+      price:"Contact for price",
+      desc:"A round smartwatch with a 1.32-inch IPS 360×360 display, Bluetooth 5.4 calling, message notifications, AI voice assistant and WhatsApp & Telegram alerts.",
+      specs:{
+        Display:"1.32\" IPS, 360×360",
+        Platform:"JL7012F7, 192MHz",
+        Memory:"RAM 684KB / ROM 80MB",
+        Battery:"190mAh Li-Polymer",
+        Bluetooth:"5.4",
+        Features:"Message notification, BT call, AI voice assistant, WhatsApp & Telegram",
+        Color:"Black / Silver"
+      },
+      colors:["#1d1d1f","#e5e5ea"],
+      images:[
+        {src:"assets/aiwatch4/front.jpg", caption:"AI Watch 4 round smartwatch"}
+      ]
+    },
+    {
+      id:"aiwatch3", cat:"adults", tag:"Adults", name:"AI Watch 3",
+      tagline:"1.27\"/1.45\" IPS round watch, BT 3.0+5.4, 350mAh.",
+      price:"Contact for price",
+      desc:"A round smartwatch with a 1.27-inch or 1.45-inch IPS 360×360 display, Bluetooth 3.0+5.4 calling, message notifications, AI voice assistant and WhatsApp & Telegram alerts.",
+      specs:{
+        Display:"1.27\" or 1.45\" IPS, 360×360",
+        Platform:"JL7012F7, 192MHz",
+        Memory:"RAM 684KB / ROM 256MB",
+        Battery:"350mAh Li-Polymer",
+        Bluetooth:"3.0 + 5.4",
+        Features:"Message notification, BT call, AI voice assistant, WhatsApp & Telegram",
+        Color:"Black / Silver"
+      },
+      colors:["#1d1d1f","#e5e5ea"],
+      images:[
+        {src:"assets/aiwatch3/front.jpg", caption:"AI Watch 3 round smartwatch"}
+      ]
+    },
+    {
+      id:"aiwatch2", cat:"adults", tag:"Adults", name:"AI Watch 2",
+      tagline:"1.99\" IPS square watch, BT 3.0+5.4, 410mAh.",
+      price:"Contact for price",
+      desc:"A square large-display smartwatch with a 1.99-inch IPS 320×384 screen, Bluetooth 3.0+5.4 calling, message notifications, AI voice assistant and WhatsApp & Telegram alerts.",
+      specs:{
+        Display:"1.99\" IPS, 320×384",
+        Platform:"JL7012F7, 192MHz",
+        Memory:"RAM 684KB / ROM 128MB",
+        Battery:"410mAh Li-Polymer",
+        Bluetooth:"3.0 + 5.4",
+        Features:"Message notification, BT call, AI voice assistant, WhatsApp & Telegram",
+        Color:"Black / Silver / Titanium Steel"
+      },
+      colors:["#1d1d1f","#e5e5ea","#8e8e93"],
+      images:[
+        {src:"assets/aiwatch2/front.jpg", caption:"AI Watch 2 square smartwatch"}
+      ]
+    },
+    {
+      id:"explorerpro", cat:"adults", tag:"Adults", name:"Explorer Pro",
+      tagline:"Rugged 1.7\" IPS watch with multi-satellite GPS and 1000mAh battery.",
+      price:"Contact for price",
+      desc:"A rugged outdoor smartwatch with a 1.7-inch IPS 360×360 display, multi-satellite GPS (GPS+GAL+GLO+BDS+QZSS), flashlight, WhatsApp & Telegram alerts and a large 1000mAh battery.",
+      specs:{
+        Display:"1.7\" IPS, 360×360",
+        Platform:"JL7012F7, 192MHz",
+        Memory:"RAM 684KB / ROM 128MB+1Gb",
+        Battery:"1000mAh Li-Polymer",
+        Bluetooth:"5.4",
+        Features:"GPS + GAL + GLO + BDS + QZSS multi-satellite, flashlight, WhatsApp & Telegram",
+        Color:"Black / Silver"
+      },
+      colors:["#1d1d1f","#e5e5ea"],
+      images:[
+        {src:"assets/explorerpro/front.jpg", caption:"Explorer Pro rugged GPS watch"}
+      ]
+    },
+    {
+      id:"gtr15", cat:"adults", tag:"Adults", name:"GTR15",
+      tagline:"1.43\" IPS round watch, BT 3.0+5.4 calling and AI voice.",
+      price:"Contact for price",
+      desc:"A round smartwatch with a 1.43-inch IPS 360×360 display, Bluetooth 3.0+5.4 calling, message notifications, AI voice assistant and WhatsApp & Telegram alerts.",
+      specs:{
+        Display:"1.43\" IPS, 360×360",
+        Platform:"JL7012F7, 192MHz",
+        Memory:"RAM 684KB / ROM 256MB",
+        Battery:"350mAh Li-Polymer",
+        Bluetooth:"3.0 + 5.4",
+        Features:"Message notification, BT call, AI voice assistant, WhatsApp & Telegram",
+        Color:"Black / Rose Gold / Silver"
+      },
+      colors:["#1d1d1f","#e8c9b8","#e5e5ea"],
+      images:[
+        {src:"assets/gtr15/front.jpg", caption:"GTR15 round smartwatch"}
+      ]
+    },
+    {
+      id:"ultra5plus", cat:"adults", tag:"Adults", name:"Ultra 5 Plus",
+      tagline:"2.04\" AMOLED square watch, 3ATM, BT 3.0+5.4.",
+      price:"Contact for price",
+      desc:"A square AMOLED smartwatch with a 2.04-inch 368×448 display, 3ATM water resistance, Bluetooth 3.0+5.4 calling, AI voice assistant and WhatsApp & Telegram alerts.",
+      specs:{
+        Display:"2.04\" AMOLED, 368×448",
+        Platform:"JL7012F7, 192MHz",
+        Memory:"RAM 684KB / ROM 256MB+1Gb",
+        Battery:"350mAh Li-Polymer",
+        Bluetooth:"3.0 + 5.4",
+        Features:"Message notification, BT call, 3ATM, AI voice assistant, WhatsApp & Telegram",
+        Color:"Black / Champagne"
+      },
+      colors:["#1d1d1f","#d8c3a5"],
+      images:[
+        {src:"assets/ultra5plus/front.jpg", caption:"Ultra 5 Plus square AMOLED watch"}
+      ]
+    },
+    {
+      id:"ultra4minipro", cat:"adults", tag:"Adults", name:"Ultra 4 Mini Pro",
+      tagline:"1.85\" AMOLED square watch, BT 3.0+5.4, 280mAh.",
+      price:"Contact for price",
+      desc:"A compact square AMOLED smartwatch with a 1.85-inch 390×450 display, Bluetooth 3.0+5.4 calling, AI voice assistant and WhatsApp & Telegram alerts.",
+      specs:{
+        Display:"1.85\" AMOLED, 390×450",
+        Platform:"JL7012F7, 192MHz",
+        Memory:"RAM 684KB / ROM 256MB+1Gb",
+        Battery:"280mAh Li-Polymer",
+        Bluetooth:"3.0 + 5.4",
+        Features:"Message notification, BT call, AI voice assistant, WhatsApp & Telegram",
+        Color:"Black / Champagne"
+      },
+      colors:["#1d1d1f","#d8c3a5"],
+      images:[
+        {src:"assets/ultra4minipro/front.jpg", caption:"Ultra 4 Mini Pro square AMOLED watch"}
+      ]
+    },
+    {
+      id:"ma18max", cat:"adults", tag:"Adults", name:"MA18 Max",
+      tagline:"1.99\" IPS rugged watch, IP68, compass, ChatGPT, wireless charging.",
+      price:"Contact for price",
+      desc:"A rugged square smartwatch with a 1.99-inch IPS 320×384 display, IP68, compass, ChatGPT, WhatsApp & Telegram alerts and wireless charging.",
+      specs:{
+        Display:"1.99\" IPS, 320×384",
+        Platform:"JL7012A6S, 192MHz",
+        Memory:"RAM 684KB / ROM 128MB+1Gb",
+        Battery:"340mAh Li-Polymer",
+        Bluetooth:"3.0 + 5.4",
+        Features:"BT call, IP68, compass, ChatGPT, WhatsApp & Telegram, wireless charger",
+        Color:"Black / Silver"
+      },
+      colors:["#1d1d1f","#e5e5ea"],
+      images:[
+        {src:"assets/ma18max/front.jpg", caption:"MA18 Max rugged smartwatch"}
+      ]
+    },
+    {
+      id:"ma15max", cat:"adults", tag:"Adults", name:"MA15 Max",
+      tagline:"Round rugged watch, IP68, compass, ChatGPT, wireless charging.",
+      price:"Contact for price",
+      desc:"A round rugged smartwatch with a 1.51-inch TFT 360×360 or AMOLED 466×466 display, IP68, compass, ChatGPT, WhatsApp & Telegram alerts and wireless charging.",
+      specs:{
+        Display:"1.51\" TFT 360×360 or 1.51\" AMOLED 466×466",
+        Platform:"JL7012F6, 192MHz",
+        Memory:"RAM 684KB+2MB; ROM 2MB+128MB+1Gb",
+        Battery:"400mAh Li-Polymer",
+        Bluetooth:"3.0 + 5.4",
+        Features:"BT call, IP68, compass, ChatGPT, WhatsApp & Telegram, wireless charger",
+        Color:"Black / Silver"
+      },
+      colors:["#1d1d1f","#7a8b6f"],
+      images:[
+        {src:"assets/ma15max/front.jpg", caption:"MA15 Max round rugged watch"}
+      ]
+    },
+    {
+      id:"ma08max", cat:"adults", tag:"Adults", name:"MA08 Max",
+      tagline:"1.43\" AMOLED skeleton-style watch, IP68, compass, ChatGPT.",
+      price:"Contact for price",
+      desc:"A skeleton-style round smartwatch with a 1.43-inch AMOLED 466×466 display, IP68, compass, ChatGPT, WhatsApp & Telegram alerts and wireless charging.",
+      specs:{
+        Display:"1.43\" AMOLED, 466×466",
+        Platform:"JL7012F7, 192MHz",
+        Memory:"RAM 684KB+2MB; ROM 2MB+128MB+1Gb",
+        Battery:"280mAh Li-Polymer",
+        Bluetooth:"3.0 + 5.4",
+        Features:"BT call, IP68, compass, ChatGPT, WhatsApp & Telegram, wireless charger",
+        Color:"Black / Silver"
+      },
+      colors:["#1d1d1f","#e5e5ea"],
+      images:[
+        {src:"assets/ma08max/front.jpg", caption:"MA08 Max skeleton-style watch"}
+      ]
+    },
+    {
+      id:"mrex4", cat:"adults", tag:"Adults", name:"M-Rex4",
+      tagline:"1.43\" TFT rugged outdoor watch, 3ATM, compass, ChatGPT.",
+      price:"Contact for price",
+      desc:"A heavy-duty outdoor smartwatch with a 1.43-inch TFT 360×360 display, 3ATM, compass, ChatGPT, WhatsApp & Telegram alerts and wireless charging.",
+      specs:{
+        Display:"1.43\" TFT, 360×360",
+        Platform:"JL7012F8, 192MHz",
+        Memory:"RAM 684KB / ROM 144MB+1Gb",
+        Battery:"300mAh Li-Polymer",
+        Bluetooth:"3.0 + 5.4",
+        Features:"BT call, 3ATM, compass, ChatGPT, WhatsApp & Telegram, wireless charger",
+        Color:"Black / Silver"
+      },
+      colors:["#1d1d1f","#e8622b"],
+      images:[
+        {src:"assets/mrex4/front.jpg", caption:"M-Rex4 outdoor rugged watch"}
+      ]
+    },
+    {
+      id:"watch11ai", cat:"adults", tag:"Adults", name:"Watch 11 AI",
+      tagline:"2.07\" AMOLED 5G calling smartwatch with 2MP camera and GPS.",
+      price:"Contact for price",
+      desc:"A 5G calling smartwatch with a 2.07-inch AMOLED 410×480 display, 2MP camera, Wi-Fi/BT/FM/GPS, heart rate monitoring, dial and app download, and TikTok support.",
+      specs:{
+        Display:"2.07\" AMOLED, 410×480",
+        CPU:"SC8541E",
+        Memory:"RAM 2GB / 4GB; ROM 16GB / 32GB / 64GB",
+        Camera:"2MP",
+        Battery:"800mAh Li-Polymer",
+        Connectivity:"Wi-Fi / BT / FM / GPS",
+        Features:"5G calls, heart rate, dial download, app download, TikTok"
+      },
+      colors:["#1d1d1f"],
+      images:[
+        {src:"assets/watch11ai/front.jpg", caption:"Watch 11 AI 5G smartwatch"}
+      ]
+    },
+    {
+      id:"ultraai4", cat:"adults", tag:"Adults", name:"Ultra AI 4",
+      tagline:"2.06\" AMOLED 5G LTE smartwatch, 4GB RAM, 2MP camera, GPS.",
+      price:"Contact for price",
+      desc:"A 5G LTE smartwatch with a 2.06-inch AMOLED 410×502 display, SC8541E quad-core, up to 4GB RAM, 2MP camera, LTE Cat4, Wi-Fi/BT/FM/GPS, heart rate, dial and app download, and TikTok support.",
+      specs:{
+        Display:"2.06\" AMOLED, 410×502",
+        CPU:"SC8541E, 4×A53 1.4GHz",
+        GPU:"Mali T820 MP1 680MHz",
+        Camera:"2MP",
+        Video:"1080P 30fps H.265",
+        Memory:"LPDDR2 533MHz / LPDDR3 667MHz, up to 4GB",
+        Modem:"LTE Cat4, VoLTE, WCDMA LTE 1800/900",
+        Connectivity:"Wi-Fi / BT / FM / GPS",
+        Features:"5G calls, heart rate, dial download, app download, TikTok"
+      },
+      colors:["#e5e5ea","#1d1d1f"],
+      images:[
+        {src:"assets/ultraai4/front.jpg", caption:"Ultra AI 4 5G LTE smartwatch"}
+      ]
     }
   ];
 
@@ -761,6 +1102,8 @@
     });
     const adultCount = products.filter(p=>p.cat==='adults').length;
     const kidsCount = products.filter(p=>p.cat==='kids').length;
+    const eyewearCount = products.filter(p=>p.cat==='eyewear').length;
+    const titleMap = {kids:'Kids Watches', adults:'Adult Watches', eyewear:'AI Eyewear', all:'All Products'};
     const grid = list.length
       ? list.map(productCard).join('')
       : '<div class="empty">More models coming soon.</div>';
@@ -769,7 +1112,7 @@
     '<header class="hero">' +
       '<div class="eyebrow">New · SkyPulse Series</div>' +
       '<h1>Watch.<br>On your wrist.</h1>' +
-      '<p>Smartwatches for adults and kids — calling, location, camera and family safety, in one lineup.</p>' +
+      '<p>Smartwatches and AI eyewear for adults and kids — calling, location, camera and family safety, in one lineup.</p>' +
       '<div class="cta-row">' +
         '<a class="btn btn-blue" href="#/category/all">Shop all</a>' +
         '<a class="link-blue" href="#/category/kids">Explore kids</a>' +
@@ -788,17 +1131,23 @@
           '<div class="split-art"></div>' +
           '<span class="link-blue">Shop kids</span>' +
         '</a>' +
+        '<a class="split-card" href="#/category/eyewear">' +
+          '<h2>AI Eyewear</h2><p>' + eyewearCount + (eyewearCount===1?' model':' models') + ' · open-ear audio and camera glasses</p>' +
+          '<div class="split-art"></div>' +
+          '<span class="link-blue">Shop eyewear</span>' +
+        '</a>' +
       '</div>' +
     '</section>' +
 
     '<section>' +
       '<div class="wrap">' +
-        '<h2 class="section-title">' + (filter==='kids'?'Kids Watches':filter==='adults'?'Adult Watches':'All Watches') + '</h2>' +
+        '<h2 class="section-title">' + titleMap[filter] + '</h2>' +
         '<p class="section-sub">Tap a model to see its details.</p>' +
         '<div class="tabs">' +
           '<button class="tab' + (filter==='all'?' active':'') + '" data-f="all">All</button>' +
           '<button class="tab' + (filter==='adults'?' active':'') + '" data-f="adults">Adults</button>' +
           '<button class="tab' + (filter==='kids'?' active':'') + '" data-f="kids">Kids</button>' +
+          '<button class="tab' + (filter==='eyewear'?' active':'') + '" data-f="eyewear">Eyewear</button>' +
         '</div>' +
         '<div class="grid">' + grid + '</div>' +
       '</div>' +
@@ -830,7 +1179,7 @@
           '<div class="detail-actions">' +
             '<a class="btn btn-blue" href="' + waLink(p) + '" target="_blank" rel="noopener" data-pid="' + p.id + '" data-channel="whatsapp">Inquire on WhatsApp</a>' +
             '<a class="btn btn-ghost" href="' + mailLink(p) + '" data-pid="' + p.id + '" data-channel="email">Email Us</a>' +
-            '<a class="link-blue" href="#/category/' + p.cat + '">Back to ' + (p.cat==='kids'?'Kids':'Adults') + '</a>' +
+            '<a class="link-blue" href="#/category/' + p.cat + '">Back to ' + (p.cat==='kids'?'Kids':p.cat==='eyewear'?'Eyewear':'Adults') + '</a>' +
             '<a class="link-blue" href="#/">All watches</a>' +
           '</div>' +
         '</div>' +
@@ -854,7 +1203,7 @@
       if(p) gaEvent('view_product', {product_id:p.id, product_name:p.name, product_category:p.tag});
     } else if(hash.startsWith('category/')){
       const f = hash.split('/')[1];
-      currentFilter = ['adults','kids','all'].includes(f)?f:'all';
+      currentFilter = ['adults','kids','eyewear','all'].includes(f)?f:'all';
       view = homeView(currentFilter);
     } else {
       view = homeView('all');
