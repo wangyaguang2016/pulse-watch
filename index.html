@@ -1310,8 +1310,13 @@
     if(a.dataset.pid){
       const p = products.find(x=>x.id===a.dataset.pid);
       gaEvent('start_inquiry', {product_id:a.dataset.pid, product_name:p?p.name:'', product_category:p?p.tag:'', channel:a.dataset.channel});
-    } else if(a.href.includes('wa.me')) gaEvent('contact_click', {channel:'whatsapp'});
-    else if(a.href.startsWith('mailto:')) gaEvent('contact_click', {channel:'email'});
+    } else if(a.href.includes('wa.me')){
+      gaEvent('contact_click', {channel:'whatsapp'});
+      gaEvent('start_inquiry', {channel:'whatsapp', location:'other', product_id:'', product_name:'', product_category:''});
+    } else if(a.href.startsWith('mailto:')){
+      gaEvent('contact_click', {channel:'email'});
+      gaEvent('start_inquiry', {channel:'email', location:'other', product_id:'', product_name:'', product_category:''});
+    }
     else if(a.closest('#navLinks') || a.closest('footer'))
       gaEvent('nav_click', {link_text: a.textContent.trim(), link_href: a.getAttribute('href') || ''});
   });
