@@ -1220,6 +1220,7 @@
   function bindTabs(){
     document.querySelectorAll('.tab').forEach(btn=>{
       btn.addEventListener('click',()=>{
+        gaEvent('filter_click', {category: btn.dataset.f});
         location.hash = '#/category/' + btn.dataset.f;
       });
     });
