@@ -205,6 +205,11 @@
     .hero h1{font-size:32px}
     .foot-cols{grid-template-columns:1fr}
   }
+.search-wrap{padding:24px 0 0}
+.search-box{position:relative;max-width:520px}
+.search-box svg{position:absolute;left:16px;top:50%;transform:translateY(-50%);width:18px;height:18px;color:#86868b;pointer-events:none}
+#searchInput{width:100%;padding:13px 16px 13px 46px;border:1px solid #d2d2d7;border-radius:14px;font-size:15px;background:#f5f5f7;color:#1d1d1f;outline:none;box-sizing:border-box}
+#searchInput:focus{border-color:#0071e3;background:#fff}
 </style>
 </head>
 <body>
@@ -237,6 +242,13 @@
   </div>
 </nav>
 </div>
+
+<section class="search-wrap"><div class="wrap">
+  <div class="search-box">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7" fill="none" stroke="currentColor" stroke-width="2"/><line x1="16.5" y1="16.5" x2="21" y2="21" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+    <input id="searchInput" type="text" placeholder="Search model or name…" autocomplete="off" aria-label="Search model or name">
+  </div>
+</div></section>
 
 <main id="app"></main>
 
@@ -1130,6 +1142,7 @@
 
   const app = document.getElementById('app');
   let currentFilter = 'all';
+  let searchQ = '';
 
   const WA = "8615732660330";
   const MAIL = "505316892@qq.com";
@@ -1155,7 +1168,9 @@
   }
 
   function homeView(filter){
-    const base = filter==='all' ? products : products.filter(p=>p.cat===filter);
+    const q = searchQ.trim().toLowerCase();
+    const baseAll = filter==='all' ? products : products.filter(p=>p.cat===filter);
+    const base = q ? baseAll.filter(p=>[p.id,p.name,p.tagline,p.tag,p.price].filter(Boolean).join(' ').toLowerCase().indexOf(q)>=0) : baseAll;
     const grp = id => id.startsWith('y') ? 1 : 0;
     const list = base.slice().sort((a,b)=>{
       const g = grp(a.id)-grp(b.id);
@@ -1167,7 +1182,7 @@
     const titleMap = {kids:'Kids Watches', adults:'Adult Watches', eyewear:'AI Eyewear', all:'All Products'};
     const grid = list.length
       ? list.map(productCard).join('')
-      : '<div class="empty">More models coming soon.</div>';
+      : '<div class="empty">'+(q?'No models match your search.':'More models coming soon.')+'</div>';
 
     return '' +
     '<header class="hero">' +
@@ -1352,6 +1367,11 @@
   lb.addEventListener('click', e=>{ if(e.target.closest('[data-close]')) closeLb(); });
   document.addEventListener('keydown', e=>{ if(e.key==='Escape') closeLb(); });
 
+  (function(){
+    var input=document.getElementById('searchInput');
+    if(!input) return;
+    input.addEventListener('input', ()=>{ searchQ=input.value; router(); });
+  })();
   router();
 </script>
 
