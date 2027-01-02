@@ -1170,7 +1170,7 @@
   function homeView(filter){
     const q = searchQ.trim().toLowerCase();
     const baseAll = filter==='all' ? products : products.filter(p=>p.cat===filter);
-    const base = q ? baseAll.filter(p=>[p.id,p.name,p.tagline,p.tag,p.price].filter(Boolean).join(' ').toLowerCase().indexOf(q)>=0) : baseAll;
+    const base = q ? baseAll.filter(p=>[p.id,p.name].filter(Boolean).join(' ').toLowerCase().indexOf(q)>=0) : baseAll;
     const grp = id => id.startsWith('y') ? 1 : 0;
     const list = base.slice().sort((a,b)=>{
       const g = grp(a.id)-grp(b.id);
